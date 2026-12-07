@@ -2,6 +2,9 @@
 
 Lo más reciente arriba.
 
+## 2026-12-07
+- WEB-006: se agrega `"previews": {}` a `wrangler.jsonc`. Sin ese bloque `npx wrangler preview` falla en las ramas que no son `main` (encontrado en otro sitio con el mismo setup).
+
 ## 2026-11-26
 - **Hero en iPhone:** los textos de las tarjetas se salían de su cuadro. Safari agranda el texto en pantallas angostas por su cuenta (*text size adjust*) y la ilustración estaba achicada con `zoom`. Ahora se achica con `transform: scale` y se desactiva ese agrandado automático en todo el sitio. En pantallas de menos de 370 px se achica un poco más.
 - **Barra fija** en Inicio y Contacto: se queda arriba al hacer scroll y se compacta. En mobile se esconde al bajar y vuelve al subir; el botón dice "Agendar" en pantallas chicas.
